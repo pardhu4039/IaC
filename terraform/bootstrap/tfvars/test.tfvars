@@ -1,0 +1,5 @@
+bucket_name = "terraform-state-s3-iac"
+dynamodb_name = "IaC-dynamodb"
+region = "us-east-1"
+environment = "test"
+project = "IaC"
